@@ -1,0 +1,74 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.testimonials-section {
+  width: 100%;
+  padding: 1.5rem 1rem;
+
+  @include respond-min($tablet) {
+    padding: 1.5rem 1.5rem;
+  }
+}
+
+.testimonials-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+
+  h3 {
+    font-size: clamp(1.3rem, 3vw, 2rem);
+    font-weight: 600;
+    color: $color-primario;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    font-size: 0.95rem;
+    color: gray;
+  }
+}
+
+// Sección de testimonios
+.testimonials-content {
+  max-width: 1000px;
+  margin: 0 auto;
+
+  .testimonials-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    @include respond-min($tablet) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    @include respond-min(1024px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .testimonial-item {
+      padding: 1.2rem;
+      background: white;
+      border-radius: 5px;
+      border: 2px solid gray;
+      border-left: 4px solid $color-primario;
+      cursor: pointer;
+
+      &:hover {
+        border-color: $color-primario;
+        background-color: whitesmoke;
+      }
+
+      .testimonial-text {
+        font-size: 0.95rem;
+        font-weight: 500;
+        color: #333;
+        margin: 0;
+        line-height: 1.5;
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+@use "../utilities/variables" as *;
+
+/* reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  background-color: $color-principal-bg;
+  font-family: $fuente-principal;
+
+  h1 {
+    color: $color-primario-resaltado;
+    text-align: center;
+  }
+}
+
+header {
+  color: $color-primario-resaltado;
+  font-family: $fuente-principal;
+}
+
+main {
+  color: $color-primario;
+  font-family: $fuente-principal;
+  text-align: justify;
+
+  .banner {
+    color: $color-resaltado;
+    font-size: xx-large;
+    text-align: center;
+    font-weight: bold;
+    width: max-content;
+  }
+}
+
+.main-content {
+  max-width: $max-width-content;
+  margin: 0 auto;
+}

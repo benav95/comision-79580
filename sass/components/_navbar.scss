@@ -1,0 +1,143 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.mi-navbar {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  margin: 0 0 1rem 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: rgba(255, 255, 255, 0.4);
+  border-radius: 0;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+
+  @media (min-width: 768px) {
+    width: 100%;
+    position: static;
+    left: auto;
+    right: auto;
+    margin-left: 0;
+    margin-right: 0;
+    margin: 0;
+    overflow-x: visible;
+  }
+
+  .container-fluid {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    margin-left: 0;
+    margin-right: 0;
+    overflow-x: hidden;
+
+    @media (min-width: 768px) {
+      padding-left: 0;
+      padding-right: 0;
+      overflow-x: visible;
+    }
+  }
+  
+  .navbar-inner {
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    padding: 0.5rem 0.5rem;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+
+    @media (min-width: 768px) {
+      padding: 0.5rem 1rem;
+      gap: 1rem;
+      flex-wrap: nowrap;
+    }
+
+    @include respond-max($navbar-break) {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  }
+
+  .navbar-brand {
+    font-weight: bold;
+    color: $color-secundario;
+  }
+
+  .navbar-logo {
+    width: clamp(90px, 18vw, 150px);
+    height: auto;
+    flex-shrink: 0;
+    background: none;
+    padding: 0;
+
+    @include respond-max(768px) {
+      max-width: 130px;
+    }
+    
+    @include respond-max(576px) {
+      max-width: 110px;
+      margin: 0 auto;
+    }
+  }
+
+  .nav-link {
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    color: $color-secundario;
+    font-weight: 500;
+
+    &:hover {
+      background-color: $color-resaltado-ligero;
+      text-decoration: underline;
+    }
+  }
+
+  .mi-busqueda {
+    display: flex;
+    gap: 0.2rem;
+    flex-shrink: 0;
+    align-items: center;
+    width: 100%;
+    order: 4;
+
+    @media (min-width: 768px) {
+      width: auto;
+      order: 0;
+    }
+
+    input {
+      border-radius: 20px;
+      padding: 0.3rem 0.6rem;
+      width: auto;
+      flex: 1;
+      min-width: 100px;
+      border: 1px solid $color-sombra;
+      font-size: 0.8rem;
+
+      @media (min-width: 768px) {
+        width: clamp(150px, 20vw, 250px);
+        flex: none;
+        font-size: 0.9rem;
+        padding: 0.4rem 0.8rem;
+      }
+    }
+
+    button {
+      @include button-base(#1b7f6b);
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding: 0.3rem 0.6rem;
+      font-size: 0.8rem;
+
+      @media (min-width: 768px) {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+      }
+    }
+  }
+}

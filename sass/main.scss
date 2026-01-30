@@ -1,0 +1,21 @@
+//Usar utilities
+@use "utilities/variables";
+
+//Usar base
+@use "base/base";
+
+//Usar layout
+@use "layout/layout";
+@use "layout/sidebar";
+@use "layout/footer";
+
+
+//Usar components
+@use "components/buttons";
+@use "components/navigation";
+@use "components/navbar";
+@use "components/cards";
+@use "components/forms";
+@use "components/carousel";
+@use "components/courses";
+@use "components/testimonials";

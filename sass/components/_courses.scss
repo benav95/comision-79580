@@ -1,0 +1,134 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.courses-section {
+  width: 100%;
+  padding: 1.5rem 1rem;
+
+  @include respond-min($tablet) {
+    padding: 1.5rem 1.5rem;
+  }
+}
+
+.courses-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+
+  h2 {
+    font-size: clamp(1.3rem, 3vw, 2rem);
+    font-weight: 600;
+    color: $color-primario;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    font-size: 0.95rem;
+    color: gray;
+  }
+}
+
+// Sección de cursos
+.courses-content {
+  max-width: 1000px;
+  margin: 0 auto;
+
+  .courses-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    @include respond-min($tablet) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    @include respond-min(1024px) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .course-item {
+      padding: 1.2rem;
+      background: white;
+      border-radius: 5px;
+      border: 2px solid gray;
+      border-left: 4px solid $color-primario;
+      cursor: pointer;
+
+      &:hover {
+        border-color: $color-primario;
+        background-color: whitesmoke;
+      }
+
+      .course-title {
+        font-size: 1rem;
+        font-weight: 600;
+        color: $color-primario;
+        margin: 0 0 0.5rem 0;
+      }
+
+      .course-description {
+        font-size: 0.85rem;
+        color: gray(80%);
+        margin: 0;
+      }
+
+      .course-level {
+        font-size: 0.75rem;
+        color: $color-sombra;
+        font-weight: 500;
+        margin-top: 0.5rem;
+        text-transform: uppercase;
+      }
+    }
+  }
+}
+
+// Utilidades
+.course-image {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  margin: 1.5rem auto;
+  display: block;
+  border-radius: 5px;
+  border: 1px solid gray(80%);
+
+  @include respond-min($tablet) {
+    max-width: 250px;
+  }
+}
+
+.course-stats {
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+  margin: 2rem 0;
+  padding: 1rem;
+  background-color: #f5f5f5;
+  border-radius: 5px;
+
+  @include respond-min($tablet) {
+    gap: 2rem;
+    padding: 1.5rem;
+  }
+
+  .stat {
+    text-align: center;
+
+    .stat-number {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: $color-primario;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: #666;
+      margin-top: 0.25rem;
+      text-transform: uppercase;
+    }
+  }
+}

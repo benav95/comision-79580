@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Te contactamos</title>
+
+    <!-- Link a Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Link a CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    
+    <div class="container">
+
+        <nav class="navbar navbar-expand-lg mi-navbar">
+    <div class="container-fluid">
+        <div class="navbar-inner">
+
+            <!-- Logo -->
+            <a href="../index.html">
+                <img src="../img/logo.png" alt="Excel Bi Pro" class="navbar-logo">
+            </a>
+
+            <!-- Título -->
+            <span class="navbar-brand">
+                Otras páginas de interés
+            </span>
+
+            <!-- Botón hamburguesa -->
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSidebar"
+                aria-controls="navbarSidebar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Contenido -->
+            <div class="collapse navbar-collapse" id="navbarSidebar">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html" target="_blank">Página de inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="descubre.html" target="_blank">Descubre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="servicios.html" target="_blank">Conoce nuestros servicios</a>
+                    </li>
+                </ul>
+
+                <form class="mi-busqueda d-flex">
+                    <input type="search" placeholder="Busca lo que quieras">
+                    <button type="submit">Buscar</button>
+                </form>
+
+            </div>
+        </div>
+    </div>
+</nav>
+
+
+        <main class="main">
+        <h2>¿Deseas saber más? Estás tomando la mejor decisión, diligencia tus datos de contacto y en breve te contactaremos.</h2>
+
+        <!-- Formulario de contacto -->
+        <form method="POST" action="#">
+                <legend>Formulario de Contacto</legend>
+
+                <!-- Campo de Nombre -->
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+
+                <!-- Campo de correo -->
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+
+                <!-- Campo de Teléfono -->
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+57 XXX XXXXXX" required>
+
+                <!-- Campo de Curso Interesado -->
+                <label for="curso">Curso de interés:</label>
+                <select id="curso" name="curso" required>
+                    <option value="">-- Selecciona un curso --</option>
+                    <option value="excel">Cursos de Excel</option>
+                    <option value="powerbi">Cursos de Power BI</option>
+                    <option value="otro">Otro</option>
+                </select>
+
+                <!-- Botón de envío -->
+                <button type="submit">Enviar formulario</button>
+                <button type="reset">Limpiar formulario</button>
+        </form>
+
+        <!-- Mensaje de confirmación -->
+        <p>Hemos recibido tu mensaje y nos pondremos en contacto contigo pronto.</p>
+        <p>Mientras tanto, puedes explorar nuestros <a href="servicios.html">cursos disponibles</a>.</p>
+    
+        </main>
+
+        <footer class="footer">
+
+        <!--Pie de página con enlaces legales y de contacto-->
+
+        <!-- Sección Acerca de -->
+        <div class="footer-section">
+            <h3>Acerca de</h3>
+            <ul>
+                <li><a href="#">¿Quiénes somos?</a></li>
+                <li><a href="#">Empleo</a></li>
+                <li><a href="#">Ayuda y asistencia</a></li>
+            </ul>
+        </div>
+
+        <!-- Sección Aspectos legales -->
+        <div class="footer-section">
+            <h3>Aspectos legales</h3>
+            <ul>
+                <li><a href="#">Declaración de accesibilidad</a></li>
+                <li><a href="#">Política de privacidad</a></li>
+            </ul>
+        </div>
+
+        <!-- Sección Contáctanos -->
+        <div class="footer-section">
+            <h3>Contáctanos</h3>
+            <div class="footer-social">
+                <a href="#"><img src="../img/instagram.png" alt="Instagram" style="width: 50px; height: auto"></a>
+                <a href="#"><img src="../img/whatsapp.png" alt="Whatsapp" style="width: 50px; height: auto"></a>
+                <a href="#"><img src="../img/tiktok.png" alt="Tik Tok" style="width: 50px; height: auto"></a>
+                <a href="#"><img src="../img/correo.png" alt="Correo" style="width: 50px; height: auto"></a>
+                <a href="#"><img src="../img/telefono.jpg" alt="Teléfono" style="width: 50px; height: auto"></a>
+            </div>
+        </div>
+
+        </footer>
+
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

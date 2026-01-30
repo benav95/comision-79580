@@ -1,0 +1,24 @@
+//colores
+$color-principal-bg: #8DD7CF; //$color-bg-main
+$color-primario-resaltado: #065244; //$color-primary-dark
+$color-primario: #207868; //$color-primary
+$color-secundario: #124e43; //$color-secondary
+$color-resaltado: #055748; //$color-accent
+$color-secundario-ligero: #6bb5a8; //$color-light
+$color-resaltado-ligero: #37d8ba; //$color-highlight
+$color-sombra: #013d32; //$color-shadow
+
+//Estilos de letra
+$fuente-principal: Verdana; //$font-main
+$fuente-secundaria: Roboto; //Incluida por mí
+$fuente-parrafos: Lato; //incluida por mí
+
+//Layout
+$max-width: 1200px;
+$max-width-content: 800px;
+
+// Breakpoints
+$tablet: 768px;
+$desktop: 1024px;
+$mobile: 576px;
+$navbar-break: 991px;

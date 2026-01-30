@@ -1,0 +1,26 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.sidebar {
+  grid-area: sidebar;
+  width: 100%;
+  padding: 0;
+  max-width: none;
+
+  @include respond-min($tablet) {
+    width: auto;
+    max-width: 300px;
+    padding: 1rem;
+  }
+
+  .mi-navbar {
+    width: 100%;
+    margin: 0 0 1rem 0;
+    padding: 0;
+
+    @include respond-min($tablet) {
+      margin: 0;
+    }
+  }
+
+}

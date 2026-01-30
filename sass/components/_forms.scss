@@ -1,0 +1,103 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+form {
+  margin: 2rem auto;
+  padding: 1.5rem;
+  max-width: 600px;
+  background-color: $color-secundario-ligero;
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+
+  @include respond-min($tablet) {
+    padding: 2rem;
+  }
+}
+
+legend {
+  font-size: clamp(1.25rem, 4vw, 1.75rem);
+  font-family: $fuente-principal;
+  font-weight: bold;
+  color: $color-resaltado;
+  padding: 0 0.5rem 1rem 0;
+  width: 100%;
+  text-align: center;
+}
+
+label {
+  font-weight: bold;
+  color: $color-resaltado;
+  display: block;
+  margin-bottom: 0.5rem;
+  margin-top: 1rem;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+
+  &:first-of-type {
+    margin-top: 0;
+  }
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid $color-sombra;
+  border-radius: 5px;
+  font-family: $fuente-principal;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  box-sizing: border-box;
+  transition: border-color 0.3s, box-shadow 0.3s;
+
+  &:focus {
+    outline: none;
+    border-color: $color-resaltado;
+    box-shadow: 0 0 5px rgba($color-resaltado, 0.3);
+  }
+}
+
+textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+button[type="submit"],
+button[type="reset"] {
+  margin-top: 1.5rem;
+  margin-right: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background-color: $color-primario;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-family: $fuente-principal;
+  font-weight: bold;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  cursor: pointer;
+  transition: background-color 0.3s;
+  width: 100%;
+
+  @include respond-min($tablet) {
+    width: auto;
+    display: inline-block;
+  }
+
+  &:hover {
+    background-color: $color-resaltado;
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+button[type="reset"] {
+  background-color: $color-secundario;
+
+  &:hover {
+    background-color: $color-primario-resaltado;
+  }
+}

@@ -1,0 +1,97 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.layout-container {
+  background-color: $color-principal-bg;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "sidebar"
+    "header"
+    "main"
+    "footer";
+  gap: 0;
+  padding: 0;
+  overflow-x: hidden;
+
+  @include respond-min($tablet) {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "sidebar"
+      "header"
+      "main"
+      "footer";
+    gap: 20px;
+    padding: 20px;
+  }
+
+  @include respond-min($desktop) {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "sidebar"
+      "header"
+      "main"
+      "footer";
+    gap: 20px;
+    padding: 20px;
+  }
+}
+
+.header { 
+  text-align: center;
+  padding: 4rem 2rem 3rem;
+  background: linear-gradient(
+    135deg,
+    lighten($color-primario, 5%)
+    lighten($color-secundario, 5%)
+  );
+  border-radius: 20px;
+  grid-area: header;
+  margin: 20px 20px 0 20px;
+
+  @include respond-min($tablet) {
+    margin: 0;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: bold;
+    margin-bottom: 1rem;
+    padding: 0;
+  }
+
+  h2 {
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    font-weight: 400;
+    opacity: 0.9;
+  }
+}
+
+.sidebar { 
+  grid-area: sidebar;
+}
+
+.main { 
+  grid-area: main;
+  background-color: lighten($color-principal-bg, 5%);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  font-size: medium;
+  color: $color-secundario;
+  margin: 0 20px 20px 20px;
+
+  @include respond-min($tablet) {
+    margin: 0;
+  }
+}
+
+.footer { 
+  grid-area: footer;
+  margin: 0;
+
+  @include respond-min($tablet) {
+    margin-top: 3rem;
+  }
+}

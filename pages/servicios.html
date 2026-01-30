@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Servicios </title>
+
+    <!-- Link a Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <!-- Link a CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    
+
+
+    <div class="container">
+
+    <!-- Barra de navegación -->
+        <nav class="navbar navbar-expand-lg mi-navbar">
+            <div class="container-fluid">
+
+                <!-- Logo -->
+                <a href="../index.html" target="_blank"> 
+                    <img src="../img/logo.png" alt="" style="width: 150px; height: auto">
+                </a>
+
+                <!-- Título -->
+                <span class="navbar-brand">
+                    Otras páginas de interés
+                </span>
+
+                <!-- Botón hamburguesa (mobile) -->
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarSidebar"
+                    aria-controls="navbarSidebar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Contenido -->
+                <div class="collapse navbar-collapse" id="navbarSidebar">
+
+                    <!-- Links de navegación -->
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html" target="_blank">Página de inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./formulario-contacto.html" target="_blank">Te contactamos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./descubre.html" target="_blank">Descubre</a>
+                        </li>
+                    </ul>
+
+                    <!-- Barra de búsqueda -->
+                    <form class="mi-busqueda d-flex" action="/buscar" method="get">
+                        <input
+                            type="search"
+                            name="q"
+                            placeholder="Busca lo que quieras"
+                            aria-label="Buscar">
+                        <button type="submit">
+                            Buscar
+                        </button>
+                    </form>
+
+                </div>
+            </div>
+        </nav>
+
+        </aside>
+
+    <header class="header">
+            
+        <h1> Ofrecemos cursos personalizados, con horarios flexibles y certificados </h1>
+
+    </header>
+
+    <!-- Carrusel de cursos con Bootstrap -->
+
+    <main class="main">
+
+
+        <div id="coursesCarousel" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+
+        <!-- ===== Curso Excel ===== -->
+            <div class="carousel-item active">
+
+                <article class="course-card course-card--featured">
+
+                    <h3>Cursos de Excel</h3>
+                    <p>- Qué aprenderás</p>
+                    <p>- Requisitos</p>
+                    <p>- Qué incluye</p>
+
+                    <figure>
+                    <img src="../img/instructor.png" alt="Tu instructor" style="width: 150px; height: auto">
+                    <figcaption>Conoce a tu instructor</figcaption>
+                    </figure>
+
+                    <h4>Breve descripción del curso</h4>
+                    <p>
+                    Domina Excel de forma práctica y sencilla. Aprende a organizar datos,
+                    crear fórmulas, analizar información y automatizar tareas desde cero
+                    hasta un nivel productivo.
+                    </p>
+
+                    <h4>Además, solo por este mes este curso tiene un 20% de descuento</h4>
+
+                    <button class="card__button card__button--primary">Comprar</button>
+                    <button class="card__button card__button--secondary">Ver detalles</button>
+
+                </article>
+
+            </div>
+
+        <!-- ===== Curso Power BI ===== -->
+            <div class="carousel-item">
+
+                <article class="course-card">
+
+                    <h3>Cursos de Power BI</h3>
+                    <p>- Qué aprenderás</p>
+                    <p>- Requisitos</p>
+                    <p>- Qué incluye</p>
+
+                    <figure>
+                    <img src="../img/instructor.png" alt="Tu instructor" style="width: 150px; height: auto">
+                    <figcaption>Conoce a tu instructor</figcaption>
+                    </figure>
+
+                    <h4>Breve descripción del curso</h4>
+                    <p>
+                    Aprende Power BI y convierte datos en decisiones. Descubre cómo conectar,
+                    analizar y visualizar información con dashboards interactivos.
+                    </p>
+
+                    <button class="card__button card__button--primary">Comprar</button>
+                    <button class="card__button card__button--secondary">Ver detalles</button>
+
+                </article>
+
+            </div>
+
+        </div>
+
+            <!-- Controles del carrusel-->
+            <button class="carousel-control-prev" type="button"
+                    data-bs-target="#coursesCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button"
+                    data-bs-target="#coursesCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+            </div>
+
+    </main>
+
+    <footer class="footer">
+
+        <!--Pie de página con enlaces legales y de contacto-->
+
+        <!-- Sección Acerca de -->
+        <div class="footer-section">
+            <h3>Acerca de</h3>
+            <ul>
+                <li><a href="#">¿Quiénes somos?</a></li>
+                <li><a href="#">Empleo</a></li>
+                <li><a href="#">Ayuda y asistencia</a></li>
+            </ul>
+        </div>
+
+        <!-- Sección Aspectos legales -->
+        <div class="footer-section">
+            <h3>Aspectos legales</h3>
+            <ul>
+                <li><a href="#">Declaración de accesibilidad</a></li>
+                <li><a href="#">Política de privacidad</a></li>
+            </ul>
+        </div>
+
+        <!-- Sección Contáctanos -->
+        <div class="footer-section">
+            <h3>Contáctanos</h3>
+            <div class="footer-social">
+                <a href="#"><img src="../img/instagram.png" alt="Instagram" style="width: 50px; height: auto"></a>
+                <a href="#"><img src="../img/whatsapp.png" alt="Whatsapp" style="width: 50px; height: auto"></a>
+                <a href="#"><img src="../img/tiktok.png" alt="Tik Tok" style="width: 50px; height: auto"></a>
+                <a href="#"><img src="../img/correo.png" alt="Correo" style="width: 50px; height: auto"></a>
+                <a href="#"><img src="../img/telefono.jpg" alt="Teléfono" style="width: 50px; height: auto"></a>
+            </div>
+        </div>
+
+    </footer>
+
+    </div>    
+    
+</body>
+</html>
